@@ -11,8 +11,17 @@
     </image>
     <generator>Hugo -- 0.135.0</generator>
     <language>de-de</language>
-    <lastBuildDate>Mon, 10 Aug 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.sischreiber.com/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>I Built an Agent That Runs Build-Measure-Learn on Its Own</title>
+      <link>https://www.sischreiber.com/posts/bml/</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://www.sischreiber.com/posts/bml/</guid>
+      <description>&lt;p&gt;Build-Measure-Learn is the loop from The Lean Startup: ship something, measure what users do, learn, repeat. In most teams one turn takes weeks, mostly because a human sits in every step.&lt;/p&gt;
+&lt;p&gt;So why not hand the whole loop to an agent and only keep the merge button?&lt;/p&gt;
+&lt;p&gt;The result is build-measure-learn-agent, a toy project to try out the concept, not for scale or production. The agent watches where users struggle, forms a hypothesis, ships a change as a pull request and later checks whether it helped.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Organizing for AI: Structures That Scale</title>
       <link>https://www.sischreiber.com/posts/org/</link>
